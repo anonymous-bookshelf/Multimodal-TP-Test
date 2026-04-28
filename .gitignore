@@ -1,0 +1,25 @@
+# API keys
+.env
+*.env
+
+# FairFace dataset (large — download separately)
+data/fairface/
+
+# Experiment output
+results/
+unified_results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
